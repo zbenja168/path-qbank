@@ -337,8 +337,7 @@
       ],
       "topicId": "pathogen-associated-neoplasms",
       "topicName": "Pathogen-associated Neoplasms",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "pa34-008",
@@ -386,8 +385,7 @@
       ],
       "topicId": "pathogen-associated-neoplasms",
       "topicName": "Pathogen-associated Neoplasms",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "pa34-009",
@@ -434,8 +432,7 @@
       ],
       "topicId": "pathogen-associated-neoplasms",
       "topicName": "Pathogen-associated Neoplasms",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "pa34-010",
@@ -482,8 +479,7 @@
       ],
       "topicId": "pathogen-associated-neoplasms",
       "topicName": "Pathogen-associated Neoplasms",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "pa34-011",
@@ -530,8 +526,7 @@
       ],
       "topicId": "pathogen-associated-neoplasms",
       "topicName": "Pathogen-associated Neoplasms",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "pa34-012",
@@ -1099,8 +1094,7 @@
       ],
       "topicId": "hallmarks-of-neoplasia-genomic-instability",
       "topicName": "Hallmarks of Neoplasia: Genomic Instability",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "pa31-009",
@@ -1241,8 +1235,7 @@
       ],
       "topicId": "hallmarks-of-neoplasia-genomic-instability",
       "topicName": "Hallmarks of Neoplasia: Genomic Instability",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "pa31-012",
@@ -1289,8 +1282,7 @@
       ],
       "topicId": "hallmarks-of-neoplasia-genomic-instability",
       "topicName": "Hallmarks of Neoplasia: Genomic Instability",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "papic-040",
@@ -1719,8 +1711,7 @@
       ],
       "topicId": "paraneoplastic-syndromes",
       "topicName": "Paraneoplastic Syndromes",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "pa32-008",
@@ -1767,8 +1758,7 @@
       ],
       "topicId": "paraneoplastic-syndromes",
       "topicName": "Paraneoplastic Syndromes",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "pa32-009",
@@ -1815,8 +1805,7 @@
       ],
       "topicId": "paraneoplastic-syndromes",
       "topicName": "Paraneoplastic Syndromes",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "pa32-010",
@@ -1863,8 +1852,7 @@
       ],
       "topicId": "paraneoplastic-syndromes",
       "topicName": "Paraneoplastic Syndromes",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "pa32-011",
@@ -1911,8 +1899,7 @@
       ],
       "topicId": "paraneoplastic-syndromes",
       "topicName": "Paraneoplastic Syndromes",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "pa32-012",
@@ -2197,8 +2184,7 @@
       ],
       "topicId": "epidemiology-of-cancer",
       "topicName": "Epidemiology of Cancer",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "pa33-005",
@@ -2434,8 +2420,7 @@
       ],
       "topicId": "epidemiology-of-cancer",
       "topicName": "Epidemiology of Cancer",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "pa33-010",

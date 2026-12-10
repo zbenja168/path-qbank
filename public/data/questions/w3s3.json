@@ -96,8 +96,7 @@
       ],
       "topicId": "cancer-staging-and-grading",
       "topicName": "Cancer Staging and Grading",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "pa02-003",
@@ -144,8 +143,7 @@
       ],
       "topicId": "cancer-staging-and-grading",
       "topicName": "Cancer Staging and Grading",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "pa02-004",
@@ -382,8 +380,7 @@
       ],
       "topicId": "cancer-staging-and-grading",
       "topicName": "Cancer Staging and Grading",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "pa02-009",
@@ -478,8 +475,7 @@
       ],
       "topicId": "cancer-staging-and-grading",
       "topicName": "Cancer Staging and Grading",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "pa02-011",
@@ -526,8 +522,7 @@
       ],
       "topicId": "cancer-staging-and-grading",
       "topicName": "Cancer Staging and Grading",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "pa02-012",
@@ -622,8 +617,7 @@
       ],
       "topicId": "cancer-growth-metastasis-and-medications-overview",
       "topicName": "Cancer Growth, Metastasis, and Medications Overview",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "pa42-002",
@@ -767,8 +761,7 @@
       ],
       "topicId": "cancer-growth-metastasis-and-medications-overview",
       "topicName": "Cancer Growth, Metastasis, and Medications Overview",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "pa42-005",
@@ -910,8 +903,7 @@
       ],
       "topicId": "cancer-growth-metastasis-and-medications-overview",
       "topicName": "Cancer Growth, Metastasis, and Medications Overview",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "pa42-008",
@@ -1103,8 +1095,7 @@
       ],
       "topicId": "cancer-growth-metastasis-and-medications-overview",
       "topicName": "Cancer Growth, Metastasis, and Medications Overview",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "pa42-012",

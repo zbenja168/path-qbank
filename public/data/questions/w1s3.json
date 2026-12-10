@@ -373,8 +373,7 @@
       ],
       "topicId": "autopsy",
       "topicName": "Autopsy",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "pa11-009",
@@ -420,8 +419,7 @@
       ],
       "topicId": "autopsy",
       "topicName": "Autopsy",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "pa11-010",
@@ -560,8 +558,7 @@
       ],
       "topicId": "autopsy",
       "topicName": "Autopsy",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "papic-053",
@@ -846,8 +843,7 @@
       ],
       "topicId": "environmental-disease-chemicals-and-substances",
       "topicName": "Environmental Disease Part 1 of 2: Chemicals and Substances",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "pa09-006",
@@ -988,8 +984,7 @@
       ],
       "topicId": "environmental-disease-chemicals-and-substances",
       "topicName": "Environmental Disease Part 1 of 2: Chemicals and Substances",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "pa09-009",
@@ -1036,8 +1031,7 @@
       ],
       "topicId": "environmental-disease-chemicals-and-substances",
       "topicName": "Environmental Disease Part 1 of 2: Chemicals and Substances",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "pa09-010",
@@ -1132,8 +1126,7 @@
       ],
       "topicId": "environmental-disease-chemicals-and-substances",
       "topicName": "Environmental Disease Part 1 of 2: Chemicals and Substances",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "pa09-012",
@@ -1422,8 +1415,7 @@
       ],
       "topicId": "environmental-disease-physical-agents",
       "topicName": "Environmental Disease Part 2 of 2: Physical Agents",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "pa01-006",
@@ -1518,8 +1510,7 @@
       ],
       "topicId": "environmental-disease-physical-agents",
       "topicName": "Environmental Disease Part 2 of 2: Physical Agents",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "pa01-008",
@@ -1567,8 +1558,7 @@
       ],
       "topicId": "environmental-disease-physical-agents",
       "topicName": "Environmental Disease Part 2 of 2: Physical Agents",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "pa01-009",
@@ -1664,8 +1654,7 @@
       ],
       "topicId": "environmental-disease-physical-agents",
       "topicName": "Environmental Disease Part 2 of 2: Physical Agents",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "pa01-011",

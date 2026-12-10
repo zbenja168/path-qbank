@@ -95,8 +95,7 @@
       ],
       "topicId": "acute-inflammation-part-1",
       "topicName": "The Inflammatory Response: Acute Inflammation (Part 1 of 2)",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "pa06-003",
@@ -143,8 +142,7 @@
       ],
       "topicId": "acute-inflammation-part-1",
       "topicName": "The Inflammatory Response: Acute Inflammation (Part 1 of 2)",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "pa06-004",
@@ -191,8 +189,7 @@
       ],
       "topicId": "acute-inflammation-part-1",
       "topicName": "The Inflammatory Response: Acute Inflammation (Part 1 of 2)",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "pa06-005",
@@ -429,8 +426,7 @@
       ],
       "topicId": "acute-inflammation-part-1",
       "topicName": "The Inflammatory Response: Acute Inflammation (Part 1 of 2)",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "pa06-010",
@@ -477,8 +473,7 @@
       ],
       "topicId": "acute-inflammation-part-1",
       "topicName": "The Inflammatory Response: Acute Inflammation (Part 1 of 2)",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "pa06-011",
@@ -525,8 +520,7 @@
       ],
       "topicId": "acute-inflammation-part-1",
       "topicName": "The Inflammatory Response: Acute Inflammation (Part 1 of 2)",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "pa06-012",
@@ -857,8 +851,7 @@
       ],
       "topicId": "chronic-inflammation-part-2",
       "topicName": "The Inflammatory Response: Chronic Inflammation (Part 2 of 2)",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "pa07-003",
@@ -905,8 +898,7 @@
       ],
       "topicId": "chronic-inflammation-part-2",
       "topicName": "The Inflammatory Response: Chronic Inflammation (Part 2 of 2)",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "pa07-004",
@@ -1001,8 +993,7 @@
       ],
       "topicId": "chronic-inflammation-part-2",
       "topicName": "The Inflammatory Response: Chronic Inflammation (Part 2 of 2)",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "pa07-006",
@@ -1049,8 +1040,7 @@
       ],
       "topicId": "chronic-inflammation-part-2",
       "topicName": "The Inflammatory Response: Chronic Inflammation (Part 2 of 2)",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "pa07-007",
@@ -1192,8 +1182,7 @@
       ],
       "topicId": "chronic-inflammation-part-2",
       "topicName": "The Inflammatory Response: Chronic Inflammation (Part 2 of 2)",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "pa07-010",
@@ -1240,8 +1229,7 @@
       ],
       "topicId": "chronic-inflammation-part-2",
       "topicName": "The Inflammatory Response: Chronic Inflammation (Part 2 of 2)",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "pa07-011",
@@ -1430,8 +1418,7 @@
       ],
       "topicId": "wound-healing-and-tissue-repair",
       "topicName": "Wound Healing and Tissue Repair",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "pa08-003",
@@ -1478,8 +1465,7 @@
       ],
       "topicId": "wound-healing-and-tissue-repair",
       "topicName": "Wound Healing and Tissue Repair",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "pa08-004",
@@ -1621,8 +1607,7 @@
       ],
       "topicId": "wound-healing-and-tissue-repair",
       "topicName": "Wound Healing and Tissue Repair",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "pa08-007",
@@ -1813,8 +1798,7 @@
       ],
       "topicId": "wound-healing-and-tissue-repair",
       "topicName": "Wound Healing and Tissue Repair",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "pa08-011",
@@ -1908,8 +1892,7 @@
       ],
       "topicId": "wound-healing-and-tissue-repair",
       "topicName": "Wound Healing and Tissue Repair",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     }
   ]
 }

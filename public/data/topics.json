@@ -11,8 +11,8 @@
           "coreCount": 14,
           "extraCount": 24,
           "questionCount": 38,
-          "hyCount": 14,
-          "hyCoreCount": 11
+          "hyCount": 7,
+          "hyCoreCount": 5
         },
         {
           "id": "introduction-to-histology-and-histology-of-connective-tissue",
@@ -21,8 +21,8 @@
           "coreCount": 14,
           "extraCount": 24,
           "questionCount": 38,
-          "hyCount": 14,
-          "hyCoreCount": 12
+          "hyCount": 5,
+          "hyCoreCount": 5
         },
         {
           "id": "histology-of-epithelial-tissue-1-of-2",
@@ -31,8 +31,8 @@
           "coreCount": 12,
           "extraCount": 24,
           "questionCount": 36,
-          "hyCount": 12,
-          "hyCoreCount": 10
+          "hyCount": 4,
+          "hyCoreCount": 4
         },
         {
           "id": "histology-of-epithelial-tissue-2-of-2",
@@ -41,8 +41,8 @@
           "coreCount": 14,
           "extraCount": 24,
           "questionCount": 38,
-          "hyCount": 14,
-          "hyCoreCount": 10
+          "hyCount": 6,
+          "hyCoreCount": 6
         }
       ],
       "week": 1,
@@ -60,8 +60,8 @@
           "coreCount": 14,
           "extraCount": 24,
           "questionCount": 38,
-          "hyCount": 14,
-          "hyCoreCount": 11
+          "hyCount": 8,
+          "hyCoreCount": 8
         },
         {
           "id": "cell-death-apoptosis-and-necrosis",
@@ -70,8 +70,8 @@
           "coreCount": 13,
           "extraCount": 24,
           "questionCount": 37,
-          "hyCount": 13,
-          "hyCoreCount": 12
+          "hyCount": 7,
+          "hyCoreCount": 7
         },
         {
           "id": "introduction-to-anatomic-pathology-for-patient-care",
@@ -80,8 +80,8 @@
           "coreCount": 14,
           "extraCount": 24,
           "questionCount": 38,
-          "hyCount": 14,
-          "hyCoreCount": 9
+          "hyCount": 6,
+          "hyCoreCount": 5
         }
       ],
       "week": 1,
@@ -99,8 +99,8 @@
           "coreCount": 13,
           "extraCount": 24,
           "questionCount": 37,
-          "hyCount": 11,
-          "hyCoreCount": 10
+          "hyCount": 7,
+          "hyCoreCount": 7
         },
         {
           "id": "environmental-disease-chemicals-and-substances",
@@ -109,8 +109,8 @@
           "coreCount": 12,
           "extraCount": 24,
           "questionCount": 36,
-          "hyCount": 12,
-          "hyCoreCount": 9
+          "hyCount": 5,
+          "hyCoreCount": 5
         },
         {
           "id": "environmental-disease-physical-agents",
@@ -119,8 +119,8 @@
           "coreCount": 12,
           "extraCount": 24,
           "questionCount": 36,
-          "hyCount": 12,
-          "hyCoreCount": 9
+          "hyCount": 5,
+          "hyCoreCount": 5
         }
       ],
       "week": 1,
@@ -138,8 +138,8 @@
           "coreCount": 16,
           "extraCount": 24,
           "questionCount": 40,
-          "hyCount": 16,
-          "hyCoreCount": 14
+          "hyCount": 8,
+          "hyCoreCount": 8
         },
         {
           "id": "chronic-inflammation-part-2",
@@ -148,8 +148,8 @@
           "coreCount": 12,
           "extraCount": 24,
           "questionCount": 36,
-          "hyCount": 11,
-          "hyCoreCount": 9
+          "hyCount": 4,
+          "hyCoreCount": 3
         },
         {
           "id": "wound-healing-and-tissue-repair",
@@ -158,8 +158,8 @@
           "coreCount": 12,
           "extraCount": 24,
           "questionCount": 36,
-          "hyCount": 12,
-          "hyCoreCount": 10
+          "hyCount": 5,
+          "hyCoreCount": 5
         }
       ],
       "week": 2,
@@ -177,8 +177,8 @@
           "coreCount": 19,
           "extraCount": 24,
           "questionCount": 43,
-          "hyCount": 19,
-          "hyCoreCount": 18
+          "hyCount": 13,
+          "hyCoreCount": 13
         },
         {
           "id": "diseases-of-the-immune-system-transplantation",
@@ -187,8 +187,8 @@
           "coreCount": 14,
           "extraCount": 24,
           "questionCount": 38,
-          "hyCount": 14,
-          "hyCoreCount": 12
+          "hyCount": 6,
+          "hyCoreCount": 6
         },
         {
           "id": "transplant-rejection",
@@ -197,8 +197,8 @@
           "coreCount": 12,
           "extraCount": 24,
           "questionCount": 36,
-          "hyCount": 12,
-          "hyCoreCount": 7
+          "hyCount": 6,
+          "hyCoreCount": 6
         }
       ],
       "week": 2,
@@ -216,8 +216,8 @@
           "coreCount": 12,
           "extraCount": 24,
           "questionCount": 36,
-          "hyCount": 12,
-          "hyCoreCount": 8
+          "hyCount": 4,
+          "hyCoreCount": 4
         },
         {
           "id": "infectious-inflammatory-causes-of-jaundice",
@@ -226,8 +226,8 @@
           "coreCount": 14,
           "extraCount": 24,
           "questionCount": 38,
-          "hyCount": 14,
-          "hyCoreCount": 10
+          "hyCount": 7,
+          "hyCoreCount": 7
         },
         {
           "id": "immune-related-and-infectious-causes-of-diarrhea",
@@ -236,8 +236,8 @@
           "coreCount": 12,
           "extraCount": 24,
           "questionCount": 36,
-          "hyCount": 12,
-          "hyCoreCount": 5
+          "hyCount": 6,
+          "hyCoreCount": 4
         }
       ],
       "week": 2,
@@ -255,8 +255,8 @@
           "coreCount": 13,
           "extraCount": 24,
           "questionCount": 37,
-          "hyCount": 12,
-          "hyCoreCount": 8
+          "hyCount": 7,
+          "hyCoreCount": 6
         },
         {
           "id": "molecular-basis-of-neoplasia-part-2",
@@ -265,8 +265,8 @@
           "coreCount": 13,
           "extraCount": 24,
           "questionCount": 37,
-          "hyCount": 13,
-          "hyCoreCount": 11
+          "hyCount": 7,
+          "hyCoreCount": 7
         },
         {
           "id": "introduction-to-neoplasia",
@@ -275,8 +275,8 @@
           "coreCount": 12,
           "extraCount": 24,
           "questionCount": 36,
-          "hyCount": 12,
-          "hyCoreCount": 8
+          "hyCount": 6,
+          "hyCoreCount": 6
         }
       ],
       "week": 3,
@@ -294,8 +294,8 @@
           "coreCount": 15,
           "extraCount": 24,
           "questionCount": 39,
-          "hyCount": 15,
-          "hyCoreCount": 14
+          "hyCount": 9,
+          "hyCoreCount": 9
         },
         {
           "id": "hallmarks-of-neoplasia-genomic-instability",
@@ -304,8 +304,8 @@
           "coreCount": 14,
           "extraCount": 24,
           "questionCount": 38,
-          "hyCount": 14,
-          "hyCoreCount": 10
+          "hyCount": 7,
+          "hyCoreCount": 7
         },
         {
           "id": "paraneoplastic-syndromes",
@@ -314,8 +314,8 @@
           "coreCount": 13,
           "extraCount": 24,
           "questionCount": 37,
-          "hyCount": 13,
-          "hyCoreCount": 12
+          "hyCount": 7,
+          "hyCoreCount": 7
         },
         {
           "id": "epidemiology-of-cancer",
@@ -324,8 +324,8 @@
           "coreCount": 13,
           "extraCount": 24,
           "questionCount": 37,
-          "hyCount": 13,
-          "hyCoreCount": 6
+          "hyCount": 5,
+          "hyCoreCount": 4
         }
       ],
       "week": 3,
@@ -343,8 +343,8 @@
           "coreCount": 12,
           "extraCount": 24,
           "questionCount": 36,
-          "hyCount": 12,
-          "hyCoreCount": 8
+          "hyCount": 5,
+          "hyCoreCount": 3
         },
         {
           "id": "cancer-growth-metastasis-and-medications-overview",
@@ -353,8 +353,8 @@
           "coreCount": 16,
           "extraCount": 24,
           "questionCount": 40,
-          "hyCount": 16,
-          "hyCoreCount": 13
+          "hyCount": 10,
+          "hyCoreCount": 9
         }
       ],
       "week": 3,

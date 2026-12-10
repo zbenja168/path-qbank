@@ -94,8 +94,7 @@
       ],
       "topicId": "introduction-to-clinical-pathology",
       "topicName": "Introduction to Clinical Pathology for Patient Care",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "pa14-003",
@@ -284,8 +283,7 @@
       ],
       "topicId": "introduction-to-clinical-pathology",
       "topicName": "Introduction to Clinical Pathology for Patient Care",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "pa14-007",
@@ -379,8 +377,7 @@
       ],
       "topicId": "introduction-to-clinical-pathology",
       "topicName": "Introduction to Clinical Pathology for Patient Care",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "pa14-009",
@@ -427,8 +424,7 @@
       ],
       "topicId": "introduction-to-clinical-pathology",
       "topicName": "Introduction to Clinical Pathology for Patient Care",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "pa14-010",
@@ -809,8 +805,7 @@
       ],
       "topicId": "infectious-inflammatory-causes-of-jaundice",
       "topicName": "Infectious/Inflammatory Causes of Jaundice",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "pa25-006",
@@ -857,8 +852,7 @@
       ],
       "topicId": "infectious-inflammatory-causes-of-jaundice",
       "topicName": "Infectious/Inflammatory Causes of Jaundice",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "pa25-007",
@@ -905,8 +899,7 @@
       ],
       "topicId": "infectious-inflammatory-causes-of-jaundice",
       "topicName": "Infectious/Inflammatory Causes of Jaundice",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "pa25-008",
@@ -1426,8 +1419,7 @@
       ],
       "topicId": "immune-related-and-infectious-causes-of-diarrhea",
       "topicName": "Immune-related and Infectious Causes of Diarrhea",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "pa24-005",
